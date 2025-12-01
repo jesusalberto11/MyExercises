@@ -1,0 +1,141 @@
+.exercises-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.exercises-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.exercises-header h1 {
+  font-size: 1.75rem;
+}
+
+.exercises-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.exercises-filter input {
+  max-width: 400px;
+}
+
+.exercises-empty {
+  text-align: center;
+  padding: 3rem;
+}
+
+.exercises-groups {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.exercise-group h2 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.exercise-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: var(--bg-tertiary);
+  border-radius: var(--border-radius);
+}
+
+.exercise-name {
+  font-weight: 500;
+  cursor: pointer;
+  flex: 1;
+}
+
+.exercise-name:hover {
+  color: var(--primary);
+}
+
+.exercise-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.btn-edit,
+.btn-delete {
+  background: none;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.btn-edit:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: var(--danger);
+  color: white;
+}
+
+.exercise-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.form-error {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  padding: 0.75rem;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+.form-actions button {
+  min-width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

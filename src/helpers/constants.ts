@@ -1,0 +1,16 @@
+export const MUSCLE_GROUPS = [
+  'Pecho',
+  'Espalda',
+  'Hombros',
+  'Biceps',
+  'Triceps',
+  'Piernas',
+  'Cuádriceps',
+  'Isquiotibiales',
+  'Glúteos',
+  'Pantorrillas',
+  'Abdomen',
+  'Core',
+  'Antebrazo',
+  'Trapecio',
+];
